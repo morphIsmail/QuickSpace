@@ -2,10 +2,16 @@
 
 [English](README.en.md) · [普通话](README.cmn.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية الفصحى](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Naijá](README.pcm.md) · [مصرى](README.arz.md)
 
-README last updated December 9, 2026.
+QuickSpace gives you one place to open the folders, apps, and websites you use most on Windows 11 x64.
 
-When adding a folder or shortcut, pick an icon from the grid and a color from the 24 swatches. Categories use the same palette. To keep an existing custom color when renaming an item, leave the swatches untouched.
-QuickSpace is a local folder launcher for Windows 11 x64. The main window groups saved folders by category. Search matches card names, paths, and category names. Clearing the query brings you back to the selected tab.
+- Press `Ctrl+Alt+Space` to bring up the launcher, then search by name, path, or category.
+- Group shortcuts by task and give them distinct colors and icons so you can spot the right card at a glance.
+
+![Empty QuickSpace window with a button to add the first folder](../screenshots/demo-1.jpg)
+
+![QuickSpace showing categories and four shortcut cards](../screenshots/demo-2.jpg)
+
+README last updated December 9, 2026.
 
 ## Installation on Windows 11 x64
 
@@ -18,6 +24,8 @@ QuickSpace is a local folder launcher for Windows 11 x64. The main window groups
 On first launch, QuickSpace creates an empty configuration at `%LOCALAPPDATA%\app.quickspace.launcher\config.json`. Its neighbor `config.backup.json` holds the last valid state before a change. If the main file is damaged, QuickSpace saves the original bytes as `config.corrupt-<UUID>.json` and restores the working copy. A missing usable backup or an unsupported schema version produces an error in the window.
 
 ## Using the launcher
+
+When adding a folder or shortcut, pick an icon from the grid and a color from the 24 swatches. Categories use the same palette. To keep an existing custom color when renaming an item, leave the swatches untouched.
 
 Click Add shortcut next to Add folder to enter a program path or website address. Click Choose EXE… or type a link beginning with `https://` or `http://`. Name and save the card. Clicking it starts the program or opens the site in your default browser.
 

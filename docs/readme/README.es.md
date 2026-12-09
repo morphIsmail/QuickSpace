@@ -2,10 +2,16 @@
 
 [English](README.en.md) · [普通话](README.cmn.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية الفصحى](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Naijá](README.pcm.md) · [مصرى](README.arz.md)
 
-Última actualización del README: 9 de diciembre de 2026.
+QuickSpace reúne las carpetas, aplicaciones y páginas web que más usas en una sola ventana de Windows 11 x64.
 
-Al añadir una carpeta o un acceso directo, elige un icono de la cuadrícula y uno de los 24 colores. Las categorías usan la misma paleta. Para conservar un color personalizado anterior al cambiar el nombre, deja los colores sin seleccionar.
-QuickSpace es un lanzador local de carpetas para Windows 11 x64. La ventana principal agrupa las carpetas guardadas por categoría. Puedes buscar por nombre de tarjeta, ruta o categoría. Al borrar la búsqueda, vuelves a la pestaña seleccionada.
+- Pulsa `Ctrl+Alt+Space` para abrir el lanzador y busca por nombre, ruta o categoría.
+- Agrupa los accesos directos por tarea y usa colores e iconos para reconocer cada tarjeta de un vistazo.
+
+![Ventana vacía de QuickSpace con el botón para añadir la primera carpeta](../screenshots/demo-1.jpg)
+
+![QuickSpace con categorías y cuatro tarjetas de acceso directo](../screenshots/demo-2.jpg)
+
+Última actualización del README: 9 de diciembre de 2026.
 
 ## Instalación en Windows 11 x64
 
@@ -18,6 +24,8 @@ QuickSpace es un lanzador local de carpetas para Windows 11 x64. La ventana prin
 Al iniciarse por primera vez, QuickSpace crea una configuración vacía en `%LOCALAPPDATA%\app.quickspace.launcher\config.json`. El archivo contiguo `config.backup.json` conserva el último estado válido anterior al cambio. Si el archivo principal está dañado, guarda sus bytes originales en `config.corrupt-<UUID>.json` y restaura la copia válida. Si no hay copia válida o la versión del esquema es incompatible, muestra un error.
 
 ## Uso del lanzador
+
+Al añadir una carpeta o un acceso directo, elige un icono de la cuadrícula y uno de los 24 colores. Las categorías usan la misma paleta. Para conservar un color personalizado anterior al cambiar el nombre, deja los colores sin seleccionar.
 
 «Añadir acceso directo», junto a «Añadir carpeta», acepta la ruta de un programa o la dirección de un sitio. Pulsa «Elegir EXE…» o escribe un enlace con `https://` o `http://`. Dale un nombre y guarda la tarjeta. Al pulsarla, se inicia el programa o se abre el sitio en el navegador predeterminado.
 

@@ -2,10 +2,16 @@
 
 [English](README.en.md) · [普通话](README.cmn.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية الفصحى](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Naijá](README.pcm.md) · [مصرى](README.arz.md)
 
-Dernière mise à jour du README le 9 décembre 2026.
+QuickSpace réunit dans une seule fenêtre les dossiers, les applications et les sites que vous ouvrez le plus souvent sous Windows 11 x64.
 
-Dans le formulaire de dossier ou de raccourci, choisissez une icône dans la grille et l’une des 24 couleurs. Les catégories utilisent la même palette. Pour conserver une ancienne couleur personnalisée lors d’un changement de nom, ne sélectionnez aucune couleur.
-QuickSpace est un lanceur local de dossiers pour Windows 11 x64. La fenêtre principale présente les dossiers enregistrés par catégorie. La recherche porte sur le nom de la carte, le chemin et la catégorie. Effacez la recherche pour revenir à l’onglet sélectionné.
+- Appuyez sur `Ctrl+Alt+Space` pour afficher le lanceur, puis recherchez un raccourci par nom, chemin ou catégorie.
+- Regroupez vos raccourcis par tâche et associez-leur des couleurs et des icônes pour les repérer d’un coup d’œil.
+
+![Fenêtre QuickSpace vide avec le bouton d’ajout du premier dossier](../screenshots/demo-1.jpg)
+
+![QuickSpace avec des catégories et quatre cartes de raccourcis](../screenshots/demo-2.jpg)
+
+Dernière mise à jour du README le 9 décembre 2026.
 
 ## Installation sous Windows 11 x64
 
@@ -18,6 +24,8 @@ QuickSpace est un lanceur local de dossiers pour Windows 11 x64. La fenêtre pri
 Au premier lancement, QuickSpace crée une configuration vide dans `%LOCALAPPDATA%\app.quickspace.launcher\config.json`. À côté, `config.backup.json` contient le dernier état valide avant modification. Si le fichier principal est endommagé, l’application conserve ses octets d’origine dans `config.corrupt-<UUID>.json` et restaure la copie valide. Elle affiche une erreur si aucune sauvegarde valide n’existe ou si la version du schéma est incompatible.
 
 ## Utilisation du lanceur
+
+Dans le formulaire de dossier ou de raccourci, choisissez une icône dans la grille et l’une des 24 couleurs. Les catégories utilisent la même palette. Pour conserver une ancienne couleur personnalisée lors d’un changement de nom, ne sélectionnez aucune couleur.
 
 « Ajouter un raccourci », à côté de « Ajouter un dossier », accepte le chemin d’un programme ou l’adresse d’un site. Cliquez sur « Choisir un EXE… » ou saisissez un lien commençant par `https://` ou `http://`. Nommez la carte et enregistrez-la. Un clic lance le programme ou ouvre le site dans le navigateur par défaut.
 

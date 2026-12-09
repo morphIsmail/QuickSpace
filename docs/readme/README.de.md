@@ -2,10 +2,16 @@
 
 [English](README.en.md) · [普通话](README.cmn.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية الفصحى](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Naijá](README.pcm.md) · [مصرى](README.arz.md)
 
-README zuletzt aktualisiert am 9. Dezember 2026.
+Mit QuickSpace öffnen Sie häufig genutzte Ordner, Programme und Websites in Windows 11 x64 über ein einziges Fenster.
 
-Beim Anlegen eines Ordners oder einer Verknüpfung stehen ein Symbolraster und 24 Farbfelder zur Auswahl. Kategorien verwenden dieselben Farben. Um beim Umbenennen eine frühere benutzerdefinierte Farbe zu behalten, wählen Sie kein Farbfeld aus.
-QuickSpace ist ein lokaler Ordnerstarter für Windows 11 x64. Das Hauptfenster gruppiert gespeicherte Ordner nach Kategorien. Die Suche berücksichtigt Kartennamen, Pfade und Kategorienamen. Leeren Sie das Suchfeld, um zum gewählten Reiter zurückzukehren.
+- Rufen Sie QuickSpace mit `Ctrl+Alt+Space` auf und suchen Sie nach Name, Pfad oder Kategorie.
+- Gruppieren Sie Verknüpfungen nach Aufgabe. An Farben und Symbolen erkennen Sie die passende Karte auf einen Blick.
+
+![Leeres QuickSpace-Fenster mit Schaltfläche zum Hinzufügen des ersten Ordners](../screenshots/demo-1.jpg)
+
+![QuickSpace mit Kategorien und vier Verknüpfungskarten](../screenshots/demo-2.jpg)
+
+README zuletzt aktualisiert am 9. Dezember 2026.
 
 ## Installation unter Windows 11 x64
 
@@ -18,6 +24,8 @@ QuickSpace ist ein lokaler Ordnerstarter für Windows 11 x64. Das Hauptfenster g
 Beim ersten Start legt QuickSpace unter `%LOCALAPPDATA%\app.quickspace.launcher\config.json` eine leere Konfiguration an. Daneben enthält `config.backup.json` den letzten gültigen Stand vor einer Änderung. Bei einer beschädigten Hauptdatei sichert QuickSpace deren ursprüngliche Bytes unter `config.corrupt-<UUID>.json` und stellt die gültige Kopie wieder her. Fehlt eine gültige Sicherung oder wird die Schemaversion nicht unterstützt, erscheint eine Fehlermeldung.
 
 ## Bedienung
+
+Beim Anlegen eines Ordners oder einer Verknüpfung stehen ein Symbolraster und 24 Farbfelder zur Auswahl. Kategorien verwenden dieselben Farben. Um beim Umbenennen eine frühere benutzerdefinierte Farbe zu behalten, wählen Sie kein Farbfeld aus.
 
 „Verknüpfung hinzufügen“ neben „Ordner hinzufügen“ akzeptiert einen Programmpfad oder eine Webadresse. Klicken Sie auf „EXE auswählen…“ oder geben Sie einen Link mit `https://` oder `http://` ein. Benennen und speichern Sie die Karte. Ein Klick startet das Programm oder öffnet die Website im Standardbrowser.
 

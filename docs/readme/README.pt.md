@@ -2,10 +2,16 @@
 
 [English](README.en.md) · [普通话](README.cmn.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية الفصحى](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Naijá](README.pcm.md) · [مصرى](README.arz.md)
 
-Última atualização do README em 9 de dezembro de 2026.
+O QuickSpace reúne em uma só janela as pastas, os aplicativos e os sites que você mais usa no Windows 11 x64.
 
-No formulário de pasta ou atalho, escolha um ícone na grade e uma das 24 cores. O editor de categorias usa as mesmas cores. Ao renomear, deixe as amostras sem seleção para manter uma cor personalizada anterior.
-O QuickSpace é um iniciador local de pastas para Windows 11 x64. A janela principal organiza as pastas salvas por categoria. A busca considera o nome do cartão, o caminho e o nome da categoria. Limpar a busca leva de volta à aba selecionada.
+- Pressione `Ctrl+Alt+Space` para abrir o iniciador e pesquise por nome, caminho ou categoria.
+- Agrupe os atalhos por tarefa e use cores e ícones para reconhecer cada cartão de relance.
+
+![Janela vazia do QuickSpace com o botão para adicionar a primeira pasta](../screenshots/demo-1.jpg)
+
+![QuickSpace com categorias e quatro cartões de atalhos](../screenshots/demo-2.jpg)
+
+Última atualização do README em 9 de dezembro de 2026.
 
 ## Instalação no Windows 11 x64
 
@@ -18,6 +24,8 @@ O QuickSpace é um iniciador local de pastas para Windows 11 x64. A janela princ
 Na primeira execução, o QuickSpace cria uma configuração vazia em `%LOCALAPPDATA%\app.quickspace.launcher\config.json`. Ao lado, `config.backup.json` guarda o último estado válido anterior à alteração. Se o arquivo principal estiver danificado, o aplicativo salva os bytes originais em `config.corrupt-<UUID>.json` e restaura a cópia válida. A janela mostra um erro se não houver cópia válida ou se a versão do esquema for incompatível.
 
 ## Como usar o iniciador
+
+No formulário de pasta ou atalho, escolha um ícone na grade e uma das 24 cores. O editor de categorias usa as mesmas cores. Ao renomear, deixe as amostras sem seleção para manter uma cor personalizada anterior.
 
 «Adicionar atalho», ao lado de «Adicionar pasta», aceita o caminho de um programa ou o endereço de um site. Clique em «Escolher EXE…» ou digite um link com `https://` ou `http://`. Dê um nome ao cartão e salve. Um clique inicia o programa ou abre o site no navegador padrão.
 

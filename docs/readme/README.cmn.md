@@ -2,10 +2,16 @@
 
 [English](README.en.md) · [普通话](README.cmn.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية الفصحى](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Naijá](README.pcm.md) · [مصرى](README.arz.md)
 
-README 最后更新于 2026 年 12 月 9 日。
+QuickSpace 将常用的文件夹、应用和网站集中在一个窗口中，方便你在 Windows 11 x64 上随时打开。
 
-添加文件夹或快捷方式时，可从网格中选择图标，并从 24 个色块中选择颜色。类别编辑器使用同一组颜色。重命名时，如需保留原有的自定义颜色，请勿选择色块。
-QuickSpace 是适用于 Windows 11 x64 的本地文件夹启动器。主窗口按类别展示已保存的文件夹。搜索支持卡片名称、路径和类别名称。清空搜索框即可返回之前选中的标签页。
+- 按 `Ctrl+Alt+Space` 调出启动器，然后按名称、路径或类别搜索快捷方式。
+- 按任务整理快捷方式，为卡片设置不同的颜色和图标，一眼就能找到需要的那张。
+
+![QuickSpace 空窗口，中央是添加第一个文件夹的按钮](../screenshots/demo-1.jpg)
+
+![QuickSpace 中的分类标签和四张快捷方式卡片](../screenshots/demo-2.jpg)
+
+README 最后更新于 2026 年 12 月 9 日。
 
 ## 在 Windows 11 x64 上安装
 
@@ -18,6 +24,8 @@ QuickSpace 是适用于 Windows 11 x64 的本地文件夹启动器。主窗口�
 首次启动时，QuickSpace 会在 `%LOCALAPPDATA%\app.quickspace.launcher\config.json` 创建空配置。旁边的 `config.backup.json` 保存修改前最近一次有效的状态。如果主文件损坏，程序会将原始字节保存在 `config.corrupt-<UUID>.json` 中，然后恢复可用副本。没有可用备份或配置架构版本不受支持时，窗口会显示错误。
 
 ## 使用启动器
+
+添加文件夹或快捷方式时，可从网格中选择图标，并从 24 个色块中选择颜色。类别编辑器使用同一组颜色。重命名时，如需保留原有的自定义颜色，请勿选择色块。
 
 “添加文件夹”旁边的“添加快捷方式”支持程序路径和网址。点击“选择 EXE…”或输入以 `https://` 或 `http://` 开头的网址，填写名称后保存。点击卡片即可启动程序或在默认浏览器中打开网站。
 

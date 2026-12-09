@@ -2,10 +2,16 @@
 
 [English](README.en.md) · [普通话](README.cmn.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية الفصحى](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Naijá](README.pcm.md) · [مصرى](README.arz.md)
 
-README terakhir diperbarui pada 9 Desember 2026.
+Dengan QuickSpace, Anda bisa membuka folder, aplikasi, dan situs yang sering digunakan dari satu jendela di Windows 11 x64.
 
-Saat menambahkan folder atau pintasan, pilih ikon dari kisi dan salah satu dari 24 warna. Editor kategori memakai palet yang sama. Saat mengganti nama, biarkan pilihan warna kosong untuk mempertahankan warna kustom lama.
-QuickSpace adalah peluncur folder lokal untuk Windows 11 x64. Jendela utama menampilkan folder tersimpan menurut kategori. Pencarian mencocokkan nama kartu, jalur, dan nama kategori. Kosongkan pencarian untuk kembali ke tab yang sebelumnya dipilih.
+- Tekan `Ctrl+Alt+Space` untuk menampilkan peluncur, lalu cari pintasan berdasarkan nama, lokasi, atau kategori.
+- Kelompokkan pintasan menurut tugas. Gunakan warna dan ikon agar kartu yang Anda cari mudah dikenali.
+
+![Jendela QuickSpace kosong dengan tombol untuk menambahkan folder pertama](../screenshots/demo-1.jpg)
+
+![QuickSpace dengan kategori dan empat kartu pintasan](../screenshots/demo-2.jpg)
+
+README terakhir diperbarui pada 9 Desember 2026.
 
 ## Instalasi pada Windows 11 x64
 
@@ -18,6 +24,8 @@ QuickSpace adalah peluncur folder lokal untuk Windows 11 x64. Jendela utama mena
 Saat pertama dijalankan, QuickSpace membuat konfigurasi kosong di `%LOCALAPPDATA%\app.quickspace.launcher\config.json`. Berkas `config.backup.json` di direktori yang sama menyimpan keadaan valid terakhir sebelum perubahan. Jika berkas utama rusak, aplikasi menyimpan bita aslinya sebagai `config.corrupt-<UUID>.json` lalu memulihkan salinan yang valid. Pesan kesalahan muncul jika tidak ada cadangan yang valid atau versi skema tidak didukung.
 
 ## Menggunakan peluncur
+
+Saat menambahkan folder atau pintasan, pilih ikon dari kisi dan salah satu dari 24 warna. Editor kategori memakai palet yang sama. Saat mengganti nama, biarkan pilihan warna kosong untuk mempertahankan warna kustom lama.
 
 «Tambah pintasan» di sebelah «Tambah folder» menerima jalur program atau alamat situs. Klik «Pilih EXE…» atau masukkan tautan berawalan `https://` atau `http://`. Beri nama kartu lalu simpan. Klik kartu untuk menjalankan program atau membuka situs di peramban bawaan.
 

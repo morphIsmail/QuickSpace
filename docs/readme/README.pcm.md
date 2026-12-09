@@ -2,10 +2,16 @@
 
 [English](README.en.md) · [普通话](README.cmn.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية الفصحى](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Naijá](README.pcm.md) · [مصرى](README.arz.md)
 
-Dem last update dis README on 9 December 2026.
+With QuickSpace, you fit open di folders, apps and websites wey you dey use well well from one window for Windows 11 x64.
 
-Wen you dey add folder or shortcut, pick one icon from di grid and one of di 24 colours. Di category editor get di same colours. If you wan change name but keep one custom colour wey you choose before, leave di colour samples as dem dey.
-QuickSpace na local folder launcher for Windows 11 x64. Di main window group di folders wey you save by category. You fit search with card name, path or category name. Clear di search to go back to di tab wey you select.
+- Press `Ctrl+Alt+Space` to bring up di launcher, then use name, path or category to find di shortcut wey you want.
+- Put shortcuts for di same task together. Give dem different colours and icons so you fit spot di right card quick.
+
+![Empty QuickSpace window with button to add di first folder](../screenshots/demo-1.jpg)
+
+![QuickSpace dey show categories and four shortcut cards](../screenshots/demo-2.jpg)
+
+Dem last update dis README on 9 December 2026.
 
 ## How to install am for Windows 11 x64
 
@@ -18,6 +24,8 @@ QuickSpace na local folder launcher for Windows 11 x64. Di main window group di 
 Di first time QuickSpace start, e create empty settings for `%LOCALAPPDATA%\app.quickspace.launcher\config.json`. Di `config.backup.json` file beside am keep di last good settings from before di change. If di main file spoil, di app save di original bytes as `config.corrupt-<UUID>.json` and bring back di good copy. If no good backup dey, or di app no support di schema version, you go see error for di window.
 
 ## How to use di launcher
+
+Wen you dey add folder or shortcut, pick one icon from di grid and one of di 24 colours. Di category editor get di same colours. If you wan change name but keep one custom colour wey you choose before, leave di colour samples as dem dey.
 
 “Add shortcut” dey beside “Add folder”. E accept program path or website address. Click “Choose EXE…” or type link wey start with `https://` or `http://`. Give di card name and save am. Click am to start di program or open di site for your default browser.
 
