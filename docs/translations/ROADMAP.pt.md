@@ -1,0 +1,28 @@
+# Estágios de desenvolvimento
+
+[English](ROADMAP.en.md) · [普通话](ROADMAP.cmn.md) · [हिन्दी](ROADMAP.hi.md) · [Español](ROADMAP.es.md) · [العربية الفصحى](ROADMAP.ar.md) · [Français](ROADMAP.fr.md) · [বাংলা](ROADMAP.bn.md) · [Português](ROADMAP.pt.md) · [Bahasa Indonesia](ROADMAP.id.md) · [اردو](ROADMAP.ur.md) · [Русский](ROADMAP.ru.md) · [Deutsch](ROADMAP.de.md) · [日本語](ROADMAP.ja.md) · [Naijá](ROADMAP.pcm.md) · [مصرى](ROADMAP.arz.md)
+
+[QuickSpace README](../readme/README.pt.md)
+
+A ordem corresponde a §32 [especificação do projeto](SPEC.pt.md). Para prosseguir para a próxima etapa, é necessária uma montagem funcional e o resultado das verificações em [registro de testes](TESTING.pt.md).
+
+| Palco | Tarefas | Critérios de conclusão |
+|---|---|---|
+| 1. Inicialização | Verifique o Windows e as ferramentas, confirme a arquitetura, construa uma janela básica do Tauri 2 com Vite, conecte recursos locais e configure dev/release. | As dependências são instaladas usando arquivos de bloqueio. Vite coleta recursos. Tauri abre uma janela de desenvolvimento. O EXE montado abre uma página em russo no WebView2 após interromper o Vite. |
+| 2. Integração de sistema | Uma janela pop-up sem borda, na parte superior das janelas, fora da barra de tarefas. Bandeja, global Ctrl+Alt+Space, perto da bandeja, ative a instância existente, abra o diretório no explorer. | Clicar na bandeja e repetir a combinação muda a janela. Executá-lo novamente ativará um processo. "Sair" completa. Selecionar uma pasta existente abre o Explorador de Arquivos. O erro deixa a janela visível. A posição e o tamanho cabem na área de trabalho do monitor ativo. |
+| 3. Modelo de dados | Modelos Rust, comandos digitados, UUIDs, validação, versionamento de esquema e migrações, diretório de dados Tauri, serialização de alterações, substituição segura e fallback JSON. | Os autotestes cobrem configuração vazia, validação e migrações, gravação, alterações simultâneas e recuperação. O arquivo danificado é salvo. As gravações são bloqueadas para futuras versões de esquema desconhecidas. Reiniciar salva os dados. |
+| 4. Interface principal | Barra superior, pesquisa com compensação, abas, gerenciamento de categorias e sua ordem, grade, barra inferior, estados vazios e notificações. As ações são conectadas assim que os comandos correspondentes estiverem prontos. | Primeiro lançamento sem exemplos. As categorias são criadas e alteradas, excluindo cartões de desvinculação. A pesquisa por nome, caminho e categoria funciona entre guias com cirílico, latim, maiúsculas e minúsculas e espaços. A limpeza restaura a guia. O foco está visível, as listas são roladas. |
+| 5. Gerenciamento de cartões | Seleção de pastas por caixa de diálogo do sistema, caminho manual, drop externo Tauri, formulários com visualização, ícones e paleta Lucide, edição, exclusão de atalho, menu e classificação SortableJS. | Todos os três métodos de adição funcionam. Caminho duplicado e temporariamente indisponível requer confirmação. Um clique abre o catálogo. Arrastar e soltar mantém a ordem sem abertura acidental, a pesquisa desativa a classificação. CRUD é coberto com testes. A remoção de um atalho preserva a pasta real. |
+| 6. Recursos adicionais | Favoritos, histórico recente, desabilitado e limpo, três tipos de cartões, verificação de caminho assíncrono, teclas de atalho locais e navegação por teclado. | Os favoritos mantêm a categoria principal. Mostra até 10 vagas bem-sucedidas mais recentes. O modo de exibição é restaurado. Unidades removíveis inacessíveis e UNC possuem um indicador, UI permanece responsivo. As chaves §13 funcionam levando em consideração o contexto do formulário. |
+| 7. Configurações | Grupos §16, temas, tamanhos, posição e opacidade da janela, consentimento para execução automática, alteração de combinações, importação e exportação JSON, redefinição, informações do programa. Conclua as ações da bandeja e do primeiro lançamento. | As configurações são válidas e sobrevivem às reinicializações. A execução automática é habilitada por consentimento e verificada fazendo login no Windows. Um conflito de combinação preserva a combinação original. Durante as caixas de diálogo e a edição do sistema, a janela permanece visível. Um erro ou cancelamento da importação salva os dados. Exportar e reimportar reproduz a configuração. |
+| 8. Conclusão | Matriz §30, correção de erros, medições §26, documentação de instalação e montagem, ícone da bandeja, NSIS para Windows x64, verificação de distribuição. | Instalador, inicialização sem ferramentas de desenvolvimento e desinstalação testada no Windows 11. Testado offline, vários monitores e DPI 100-200%. Os tempos reais de exibição e pesquisa de 500 cartões foram registrados. Os critérios do §33 foram cumpridos e os erros críticos conhecidos foram eliminados. |
+
+## Situação
+
+O estágio 1 foi concluído em 6 de dezembro de 2026, os estágios 2 a 7 em 7 de dezembro. O estágio 8 montou o instalador NSIS x64, testou a instalação e remoção no Windows 11 sem rede, fazendo login no Windows com execução automática habilitada, conectando e desconectando volumes, três monitores e uma coleção de 500 placas. As metas de tempo de exibição da janela e resposta de pesquisa foram atingidas em um teste.
+
+A fase 8 foi concluída em 8 de dezembro de 2026. O monitor físico confirmou 96, 120, 144 e 192 DPI nativos. Em cada escala, uma janela se abria no centro da área de trabalho, os botões de busca e configurações funcionavam. Todas as oito etapas da versão 1.0 foram concluídas. [registro de testes](TESTING.pt.md).
+
+## 1.2.0 · 2026-12-09
+
+Escolha um dos 15 idiomas na primeira tela do instalador. O inglês é o idioma padrão. Depois, você pode mudar o idioma nas configurações.

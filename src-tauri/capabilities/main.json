@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Действия локального окна QuickSpace",
+  "windows": ["main"],
+  "permissions": ["core:app:allow-version", "core:event:allow-listen", "use-launcher", "use-config"]
+}

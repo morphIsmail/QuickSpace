@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>QuickSpace</title>
+    <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles/base.css">
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <div class="launcher">
+      <header class="titlebar">
+        <img src="./assets/logo.svg" width="32" height="32" alt="">
+        <span class="brand">QuickSpace</span>
+        <span class="version" id="app-version"></span>
+        <button id="add-card" class="icon-button" type="button" aria-label="Add folder" title="Add folder" hidden><i data-lucide="folder-plus"></i></button>
+        <button id="add-shortcut" class="icon-button" type="button" aria-label="Add shortcut" title="Add shortcut" hidden><i data-lucide="link"></i></button>
+        <button id="manage" class="icon-button" type="button" aria-label="Manage categories" title="Manage categories" hidden><i data-lucide="tags"></i></button>
+        <button id="settings" class="icon-button" type="button" aria-label="Settings" title="Settings (Ctrl + ,)" hidden><i data-lucide="settings"></i></button>
+        <button id="hide" class="icon-button" type="button" title="Hide window (Esc)" aria-label="Hide window" hidden>
+          <i data-lucide="chevron-down" aria-hidden="true"></i>
+        </button>
+      </header>
+      <div class="filters">
+        <div class="search-box">
+          <i data-lucide="search"></i>
+          <input id="query" type="text" autocomplete="off" placeholder="Find a folder or shortcut…" aria-label="Find a folder or shortcut">
+          <button id="clear" class="icon-button" aria-label="Clear search" title="Clear search" hidden><i data-lucide="x"></i></button>
+        </div>
+      </div>
+      <main id="results" aria-label="Folders">
+        <nav id="categories" aria-label="Categories"></nav>
+        <div id="grid"></div>
+        <div id="empty">
+          <div class="folder-symbol" aria-hidden="true"><i data-lucide="folder-open"></i></div>
+          <h1 id="empty-title">Your favourite folders are always within reach</h1>
+          <p id="empty-hint" hidden>Add your first folder for quick access.</p>
+          <button id="browse-empty" class="primary-button" type="button" hidden>Add folder</button>
+        </div>
+      </main>
+      <p id="error" role="status" aria-live="polite" hidden></p>
+      <footer id="shortcut" hidden>
+        <span id="count" aria-live="polite"></span>
+        <span id="shortcut-hint"></span>
+        <button id="shortcut-choice" hidden>Change shortcut</button>
+      </footer>
+      <aside id="first-start" hidden>Start QuickSpace with Windows?
+        <button id="enable-startup">Enable</button><button id="skip-startup">Skip</button>
+      </aside>
+    </div>
+    <dialog id="category-editor" aria-labelledby="editor-heading">
+      <header><h2 id="editor-heading">Categories</h2><button class="icon-button" id="close-editor" title="Close" aria-label="Close"><i data-lucide="x"></i></button></header>
+      <ul id="category-list"></ul>
+      <form id="category-form">
+        <fieldset class="choice-field"><legend>Category colour</legend><div class="swatch-grid" id="category-color"></div></fieldset>
+        <label for="category-name" id="name-label">New category</label>
+        <div class="form-line">
+          <input id="category-name" placeholder="Name" autocomplete="off" required>
+          <button class="primary-button" id="save-category">Create</button>
+          <button type="button" id="cancel-edit" hidden>Cancel</button>
+        </div>
+      </form>
+      <p id="editor-status" role="status" hidden></p>
+    </dialog>
+    <menu id="card-menu" popover="auto" aria-label="Shortcut actions">
+      <li><button data-action="open">Open folder</button></li>
+      <li><button data-action="favorite">Add to favourites</button></li>
+      <li><button data-action="copy">Copy path</button></li>
+      <li><button data-action="edit">Edit</button></li>
+      <li><button data-action="move">Move to category</button></li>
+      <li><button data-action="delete">Delete shortcut</button></li>
+    </menu>
+    <dialog id="library-settings" aria-labelledby="settings-heading">
+      <header><h2 id="settings-heading">Settings</h2><button class="icon-button" id="close-settings" aria-label="Close" title="Close"><i data-lucide="x"></i></button></header>
+      <nav id="settings-groups" aria-label="Settings sections">
+        <button data-group="general">General</button><button data-group="appearance">Appearance</button>
+        <button data-group="keys">Keyboard</button><button data-group="data">Data</button><button data-group="about">About</button>
+      </nav>
+      <section data-panel="general">
+        <label class="setting-row">Language<select id="language" data-pref="language"></select></label>
+        <label class="setting-row">Start with Windows<input type="checkbox" data-pref="autostart"></label>
+        <label class="setting-row">Start hidden<input type="checkbox" data-pref="startMinimized"></label>
+        <label class="setting-row">Hide after opening a folder<input type="checkbox" data-pref="hideAfterOpen"></label>
+        <label class="setting-row">Hide when focus is lost<input type="checkbox" data-pref="hideOnBlur"></label>
+        <label class="setting-row">Remember the last category<input type="checkbox" data-pref="rememberCategory"></label>
+        <label class="setting-row">Confirm before deleting a shortcut<input type="checkbox" data-pref="confirmDelete"></label>
+      </section>
+      <section data-panel="appearance" hidden>
+      <label class="setting-row">Theme<select data-pref="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      <div class="setting-row"><label for="view-mode">Card view</label>
+        <select id="view-mode"><option value="grid">Tiles</option><option value="compact">Compact</option><option value="list">List</option></select>
+      </div>
+      <label class="setting-row">Window width, px<input type="number" data-pref="windowWidth" min="360" max="65535" required></label>
+      <label class="setting-row">Maximum height, px<input type="number" data-pref="windowMaxHeight" min="200" max="65535" required></label>
+      <label class="setting-row">Position<select data-pref="windowPosition"><option value="center">Centre</option><option value="top">Top</option><option value="cursor">Near the pointer</option></select></label>
+      <label class="setting-row">Background opacity, %<input type="number" data-pref="backgroundOpacity" min="0" max="100" required></label>
+      </section>
+      <section data-panel="keys" hidden>
+        <form id="key-form"><label for="global-key">Global keyboard shortcut</label>
+          <div class="form-line"><input id="global-key" required spellcheck="false" placeholder="Ctrl+Alt+Space"><button>Apply</button></div>
+        </form>
+        <button id="default-key">Restore Ctrl+Alt+Space</button>
+        <dl class="key-help"><dt>Ctrl+N</dt><dd>Add folder</dd><dt>Ctrl+F</dt><dd>Search</dd><dt>Ctrl+1–9</dt><dd>Select a tab</dd><dt>Ctrl+,</dt><dd>Settings</dd><dt>Arrows / Enter</dt><dd>Select / open card</dd><dt>Tab / Shift+Tab</dt><dd>Next / previous control</dd><dt>Esc</dt><dd>Close menu, dialog or window</dd></dl>
+      </section>
+      <section data-panel="data" hidden>
+      <div class="setting-row"><label for="show-favorites">Show Favourites tab</label><input id="show-favorites" data-pref="showFavorites" type="checkbox"></div>
+      <div class="setting-row"><label for="record-history">Save opening history</label><input id="record-history" type="checkbox"></div>
+      <div class="setting-row"><button id="clear-history" type="button">Clear history</button></div>
+      <div class="data-actions"><button data-operation="export">Export JSON…</button><button data-operation="import">Import JSON…</button>
+        <button data-operation="open_directory">Open settings folder</button><button data-operation="reset">Reset settings…</button>
+        <button data-operation="clear_collection">Clear collection…</button></div>
+      </section>
+      <section data-panel="about" hidden><h3>QuickSpace</h3><span id="about-version"></span><p>A local launcher for quickly opening folders in Windows File Explorer.</p></section>
+      <p id="library-status" role="status" hidden></p>
+    </dialog>
+    <dialog id="card-editor" aria-labelledby="card-heading">
+      <h2 id="card-heading">Add folder</h2>
+      <form id="card-form">
+        <label for="card-path">Folder path</label>
+        <div class="form-line"><input id="card-path" required spellcheck="false" autocomplete="off"><button type="button" id="pick-path">Choose folder…</button></div>
+        <label for="card-name">Name</label><input id="card-name" required autocomplete="off">
+        <label for="card-category">Category</label><select id="card-category"></select>
+        <fieldset class="choice-field"><legend>Icon</legend><div class="icon-grid" id="card-icon"></div></fieldset>
+        <div id="appearance">
+          <fieldset class="choice-field"><legend>Colour</legend><div class="swatch-grid" id="card-color"></div></fieldset>
+          <div class="card" id="card-preview" aria-label="Preview"></div>
+        </div>
+        <p id="card-status" role="status" hidden></p>
+        <div class="dialog-actions"><button type="button" id="cancel-card">Cancel</button><button type="submit" class="primary-button" id="save-card">Save</button></div>
+      </form>
+    </dialog>
+    <dialog id="card-action" aria-labelledby="action-heading">
+      <h2 id="action-heading"></h2><p id="action-name"></p>
+      <select id="move-category" aria-label="Destination category"></select>
+      <p id="action-status" role="status" hidden></p>
+      <div class="dialog-actions"><button id="cancel-action">Cancel</button><button id="apply-action" class="primary-button"></button></div>
+    </dialog>
+  </body>
+</html>

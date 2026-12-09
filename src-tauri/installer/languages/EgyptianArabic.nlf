@@ -1,0 +1,191 @@
+﻿# Header, don't edit
+NLF v6
+# Start editing here
+# Language ID
+3073
+# Font and size - dash (-) means default
+-
+-
+# Codepage - dash (-) means ASCII code page
+1200
+# RTL - anything else than RTL means LTR
+RTL
+# Translation by ..... (any credits should go here)
+# ^Branding
+نظام تثبيت Nullsoft %s
+# ^SetupCaption
+تثبيت $(^Name)
+# ^UninstallCaption
+إزالة $(^Name)
+# ^LicenseSubCaption
+: اتفاقية الترخيص
+# ^ComponentsSubCaption
+: اختيارات التثبيت
+# ^DirSubCaption
+: فولدر التثبيت
+# ^InstallingSubCaption
+: التثبيت شغّال
+# ^CompletedSubCaption
+: خلص
+# ^UnComponentsSubCaption
+: اختيارات الإزالة
+# ^UnDirSubCaption
+: فولدر الإزالة
+# ^ConfirmSubCaption
+: تأكيد
+# ^UninstallingSubCaption
+: الإزالة شغّالة
+# ^UnCompletedSubCaption
+: خلص
+# ^BackBtn
+< ارجع
+# ^NextBtn
+التالي >
+# ^AgreeBtn
+أنا موافق
+# ^AcceptBtn
+أنا موافق على شروط الرخصة
+# ^DontAcceptBtn
+أنا مش موافق على شروط الرخصة
+# ^InstallBtn
+ثبّت
+# ^UninstallBtn
+شيل
+# ^CancelBtn
+إلغاء
+# ^CloseBtn
+اقفل
+# ^BrowseBtn
+تصفّح…
+# ^ShowDetailsBtn
+اعرض التفاصيل
+# ^ClickNext
+دوس التالي عشان تكمّل.
+# ^ClickInstall
+دوس تثبيت عشان تبدأ.
+# ^ClickUninstall
+دوس إزالة عشان تبدأ تشيل البرنامج.
+# ^Name
+الاسم
+# ^Completed
+خلص
+# ^LicenseText
+اقرا رخصة $(^NameDA) قبل التثبيت. لو موافق على كل الشروط دوس أنا موافق.
+# ^LicenseTextCB
+اقرا رخصة $(^NameDA) قبل التثبيت. لو موافق علّم على الخانة اللي تحت. $_CLICK
+# ^LicenseTextRB
+اقرا رخصة $(^NameDA) قبل التثبيت. لو موافق اختار أول اختيار تحت. $_CLICK
+# ^UnLicenseText
+اقرا شروط الرخصة قبل إزالة $(^NameDA). لو موافق على كل الشروط دوس أنا موافق.
+# ^UnLicenseTextCB
+اقرا الرخصة قبل إزالة $(^NameDA). لو موافق علّم على الخانة اللي تحت. $_CLICK
+# ^UnLicenseTextRB
+اقرا الرخصة قبل إزالة $(^NameDA). لو موافق اختار أول اختيار تحت. $_CLICK
+# ^Custom
+مخصّص
+# ^ComponentsText
+علّم على المكوّنات اللي عايز تثبّتها وشيل العلامة من الباقي. $_CLICK
+# ^ComponentsSubText1
+اختار نوع التثبيت:
+# ^ComponentsSubText2_NoInstTypes
+اختار المكوّنات اللي هتثبّتها:
+# ^ComponentsSubText2
+أو اختار المكوّنات الإضافية اللي عايزها:
+# ^UnComponentsText
+علّم على المكوّنات اللي عايز تشيلها وشيل العلامة من الباقي. $_CLICK
+# ^UnComponentsSubText1
+اختار نوع الإزالة:
+# ^UnComponentsSubText2_NoInstTypes
+اختار المكوّنات اللي هتشيلها:
+# ^UnComponentsSubText2
+أو اختار المكوّنات الإضافية اللي هتشيلها:
+# ^DirText
+المثبّت هيثبّت $(^NameDA) في الفولدر ده. لو عايزه في مكان تاني، دوس تصفّح واختار فولدر. $_CLICK
+# ^DirSubText
+فولدر التثبيت
+# ^DirBrowseText
+اختار فولدر تثبيت $(^NameDA):
+# ^UnDirText
+المثبّت هيشيل $(^NameDA) من الفولدر ده. لو عايز تغيّره، دوس تصفّح واختار فولدر تاني. $_CLICK
+# ^UnDirSubText
+""
+# ^UnDirBrowseText
+اختار الفولدر اللي هتشيل منه $(^NameDA):
+# ^SpaceAvailable
+"المساحة المتاحة: "
+# ^SpaceRequired
+"المساحة المطلوبة: "
+# ^UninstallingText
+المثبّت هيشيل $(^NameDA) من الفولدر ده. $_CLICK
+# ^UninstallingSubText
+الإزالة من:
+# ^FileError
+الملف ما اتفتحش للكتابة: \r\n\r\n$0\r\n\r\nدوس إيقاف عشان توقف التثبيت، أو إعادة المحاولة، أو تجاهل عشان تعدّي الملف ده.
+# ^FileError_NoIgnore
+الملف ما اتفتحش للكتابة: \r\n\r\n$0\r\n\r\nدوس إعادة المحاولة عشان تجرّب تاني أو إلغاء عشان توقف التثبيت.
+# ^CantWrite
+"ما نفعش يكتب: "
+# ^CopyFailed
+النسخ فشل
+# ^CopyTo
+"انسخ لـ "
+# ^Registering
+"بيسجّل: "
+# ^Unregistering
+"بيلغي التسجيل: "
+# ^SymbolNotFound
+"الرمز مش موجود: "
+# ^CouldNotLoad
+"ما نفعش يحمّل: "
+# ^CreateFolder
+"اعمل فولدر: "
+# ^CreateShortcut
+"اعمل اختصار: "
+# ^CreatedUninstaller
+"اتعمل برنامج الإزالة: "
+# ^Delete
+"امسح الملف: "
+# ^DeleteOnReboot
+"امسح بعد إعادة التشغيل: "
+# ^ErrorCreatingShortcut
+"ما نفعش يعمل اختصار: "
+# ^ErrorCreating
+"ما نفعش يعمل: "
+# ^ErrorDecompressing
+خطأ في فك ضغط البيانات. ممكن المثبّت يكون تالف.
+# ^ErrorRegistering
+فشل تسجيل DLL
+# ^ExecShell
+"شغّل من الشِل: "
+# ^Exec
+"شغّل: "
+# ^Extract
+"فكّ: "
+# ^ErrorWriting
+"فكّ الملفات: خطأ في الكتابة للملف "
+# ^InvalidOpcode
+المثبّت تالف: كود عملية غير صالح
+# ^NoOLE
+"مفيش OLE لـ: "
+# ^OutputFolder
+"فولدر الإخراج: "
+# ^RemoveFolder
+"شيل الفولدر: "
+# ^RenameOnReboot
+"غيّر الاسم بعد إعادة التشغيل: "
+# ^Rename
+"غيّر الاسم: "
+# ^Skipped
+"اتخطّى: "
+# ^CopyDetails
+انسخ التفاصيل للحافظة
+# ^LogInstall
+سجّل خطوات التثبيت
+# ^Byte
+B
+# ^Kilo
+ K
+# ^Mega
+ M
+# ^Giga
+ G

@@ -1,0 +1,9 @@
+[[permission]]
+identifier = "use-launcher"
+description = "Управление окном, выбор каталога для карточки и открытие сохранённой папки"
+commands.allow = ["hide_launcher", "current_shortcut", "pick_card_path", "open_saved_folder", "set_editor_open", "set_launcher_height"]
+
+[[permission]]
+identifier = "use-config"
+description = "Чтение коллекции, управление категориями и ярлыками"
+commands.allow = ["get_config", "create_category", "edit_category", "save_card", "change_cards", "change_library", "check_saved_folder", "startup_notice", "update_setting", "data_action"]

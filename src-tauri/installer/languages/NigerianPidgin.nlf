@@ -1,0 +1,191 @@
+﻿# Header, don't edit
+NLF v6
+# Start editing here
+# Language ID
+15369
+# Font and size - dash (-) means default
+-
+-
+# Codepage - dash (-) means ASCII code page
+1200
+# RTL - anything else than RTL means LTR
+-
+# Translation by ..... (any credits should go here)
+# ^Branding
+Nullsoft Install System %s
+# ^SetupCaption
+Install $(^Name)
+# ^UninstallCaption
+Remove $(^Name)
+# ^LicenseSubCaption
+: Licence agreement
+# ^ComponentsSubCaption
+: Install options
+# ^DirSubCaption
+: Install folder
+# ^InstallingSubCaption
+: E dey install
+# ^CompletedSubCaption
+: E don finish
+# ^UnComponentsSubCaption
+: Removal options
+# ^UnDirSubCaption
+: Folder to remove from
+# ^ConfirmSubCaption
+: Confirm
+# ^UninstallingSubCaption
+: E dey remove
+# ^UnCompletedSubCaption
+: E don finish
+# ^BackBtn
+< Go back
+# ^NextBtn
+Go next >
+# ^AgreeBtn
+I agree
+# ^AcceptBtn
+I agree with di licence terms
+# ^DontAcceptBtn
+I no agree with di licence terms
+# ^InstallBtn
+Install am
+# ^UninstallBtn
+Remove am
+# ^CancelBtn
+Cancel
+# ^CloseBtn
+Close
+# ^BrowseBtn
+Choose folder…
+# ^ShowDetailsBtn
+Show details
+# ^ClickNext
+Click Next to continue.
+# ^ClickInstall
+Click Install to start.
+# ^ClickUninstall
+Click Remove to start removal.
+# ^Name
+Name
+# ^Completed
+E don finish
+# ^LicenseText
+Read di licence for $(^NameDA) before installation. If you agree with all di terms, click I agree.
+# ^LicenseTextCB
+Read di licence for $(^NameDA) before installation. If you agree, tick di box below. $_CLICK
+# ^LicenseTextRB
+Read di licence for $(^NameDA) before installation. If you agree, choose di first option below. $_CLICK
+# ^UnLicenseText
+Read di licence before you remove $(^NameDA). If you agree with all di terms, click I agree.
+# ^UnLicenseTextCB
+Read di licence before you remove $(^NameDA). If you agree, tick di box below. $_CLICK
+# ^UnLicenseTextRB
+Read di licence before you remove $(^NameDA). If you agree, choose di first option below. $_CLICK
+# ^Custom
+Choose by yourself
+# ^ComponentsText
+Tick di parts wey you wan install and untick di rest. $_CLICK
+# ^ComponentsSubText1
+Choose install type:
+# ^ComponentsSubText2_NoInstTypes
+Choose parts to install:
+# ^ComponentsSubText2
+Or choose di extra parts wey you want:
+# ^UnComponentsText
+Tick di parts wey you wan remove and untick di rest. $_CLICK
+# ^UnComponentsSubText1
+Choose removal type:
+# ^UnComponentsSubText2_NoInstTypes
+Choose parts to remove:
+# ^UnComponentsSubText2
+Or choose di extra parts wey you wan remove:
+# ^DirText
+Setup go install $(^NameDA) inside dis folder. To change am, click Browse and choose another folder. $_CLICK
+# ^DirSubText
+Folder to install am
+# ^DirBrowseText
+Choose folder for $(^NameDA):
+# ^UnDirText
+Setup go remove $(^NameDA) from dis folder. To change am, click Browse and choose another folder. $_CLICK
+# ^UnDirSubText
+""
+# ^UnDirBrowseText
+Choose folder to remove $(^NameDA) from:
+# ^SpaceAvailable
+"Space wey dey: "
+# ^SpaceRequired
+"Space wey e need: "
+# ^UninstallingText
+Setup go remove $(^NameDA) from dis folder. $_CLICK
+# ^UninstallingSubText
+Remove from:
+# ^FileError
+File no open for writing: \r\n\r\n$0\r\n\r\nClick Abort to stop, Retry to try again, or Ignore to skip dis file.
+# ^FileError_NoIgnore
+File no open for writing: \r\n\r\n$0\r\n\r\nClick Retry to try again or Cancel to stop installation.
+# ^CantWrite
+"E no fit write: "
+# ^CopyFailed
+Copy no work
+# ^CopyTo
+"Copy go "
+# ^Registering
+"E dey register: "
+# ^Unregistering
+"E dey remove registration: "
+# ^SymbolNotFound
+"Symbol no dey: "
+# ^CouldNotLoad
+"E no fit load: "
+# ^CreateFolder
+"Make folder: "
+# ^CreateShortcut
+"Make shortcut: "
+# ^CreatedUninstaller
+"Removal program don ready: "
+# ^Delete
+"Delete file: "
+# ^DeleteOnReboot
+"Delete after restart: "
+# ^ErrorCreatingShortcut
+"Shortcut no create: "
+# ^ErrorCreating
+"E no fit create: "
+# ^ErrorDecompressing
+Data no unpack. Di installer fit don spoil.
+# ^ErrorRegistering
+DLL registration no work
+# ^ExecShell
+"Run for shell: "
+# ^Exec
+"Run: "
+# ^Extract
+"Unpack: "
+# ^ErrorWriting
+"Unpack: file no gree write "
+# ^InvalidOpcode
+Installer don spoil: invalid opcode
+# ^NoOLE
+"No OLE for: "
+# ^OutputFolder
+"Output folder: "
+# ^RemoveFolder
+"Remove folder: "
+# ^RenameOnReboot
+"Change name after restart: "
+# ^Rename
+"Change name: "
+# ^Skipped
+"E skip: "
+# ^CopyDetails
+Copy details go clipboard
+# ^LogInstall
+Record di installation
+# ^Byte
+B
+# ^Kilo
+ K
+# ^Mega
+ M
+# ^Giga
+ G
